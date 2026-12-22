@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ============ SEO ============ -->
+  <title>Tennix | Paulo Henrique Sendas</title>
+  <meta name="description" content="Estudo de caso do Tennix: plataforma de gestão para escolas e quadras de tênis, com grade de aulas, reposições, locações e app do aluno." />
+  <meta name="author" content="Paulo Henrique Sendas" />
+  <meta name="theme-color" content="#0b0d12" />
+  <!-- EDITAR: URL final do site -->
+  <link rel="canonical" href="https://sendaspaulo.github.io/projetos/tennix.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Tennix | Paulo Henrique Sendas" />
+  <meta property="og:description" content="Plataforma de gestão para escolas e quadras de tênis." />
+  <meta property="og:url" content="https://sendaspaulo.github.io/projetos/tennix.html" />
+  <meta property="og:image" content="https://sendaspaulo.github.io/assets/projetos/tennix/login.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236d8bff'/%3E%3Ctext x='16' y='19.5' font-family='Arial' font-weight='700' font-size='8.5' text-anchor='middle' fill='%230b0d12'%3EPHSR%3C/text%3E%3C/svg%3E" />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="../assets/projetos/tennix/login.webp" imagesrcset="../assets/projetos/tennix/login-sm.webp 720w, ../assets/projetos/tennix/login.webp 1440w" imagesizes="(min-width: 1080px) 1040px, 100vw" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="../index.html" class="logo" aria-label="Paulo Henrique Sendas — início">PHSR<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html#sobre">Sobre</a></li>
+        <li><a href="../index.html#habilidades">Habilidades</a></li>
+        <li><a href="../index.html#projetos" class="active" aria-current="true">Projetos</a></li>
+        <li><a href="../index.html#trajetoria">Trajetória</a></li>
+        <li><a href="../index.html#contato">Contato</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Alternar para tema claro">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ CAPA ============ -->
+    <section class="case-hero container" aria-labelledby="case-title">
+      <a class="back-link" href="../index.html#projetos">← Todos os projetos</a>
+      <span class="badge">Projeto em destaque</span>
+      <h1 id="case-title">Tennix</h1>
+      <p class="case-tagline">Gestão para escolas e quadras de tênis</p>
+      <p class="case-lead">
+        Uma plataforma que tira a rotina de uma escola de tênis das planilhas e conversas soltas: grade semanal de aulas,
+        turmas por nível, reposições, aulas experimentais, locações de quadra, o financeiro do mês e um app em que o próprio aluno desmarca, remarca e reserva quadra.
+      </p>
+
+      <dl class="case-meta">
+        <div><dt>Tipo</dt><dd>Plataforma web + PWA</dd></div>
+        <div><dt>Papel</dt><dd>Responsável único, de ponta a ponta</dd></div>
+        <div><dt>Período</dt><dd>Abr 2026 — atual</dd></div>
+        <div><dt>Stack</dt><dd>React · TypeScript · Supabase</dd></div>
+      </dl>
+
+      <figure class="frame case-cover">
+        <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <button class="zoom" type="button" data-full="../assets/projetos/tennix/login.webp" aria-label="Ampliar: tela de login">
+          <img src="../assets/projetos/tennix/login.webp" srcset="../assets/projetos/tennix/login-sm.webp 720w, ../assets/projetos/tennix/login.webp 1440w" sizes="(min-width: 1080px) 1040px, 100vw" width="1440" height="900" fetchpriority="high" alt="Tela de login do Tennix com a chamada 'Sua quadra, organizada em poucos cliques' e acesso por perfil" />
+        </button>
+      </figure>
+    </section>
+
+    <!-- ============ CONTEXTO ============ -->
+    <section class="case-section container" aria-labelledby="ctx-title">
+      <span class="kicker reveal">Contexto</span>
+      <h2 id="ctx-title" class="reveal">Muita regra de negócio escondida numa agenda</h2>
+      <p class="reveal">
+        Uma escola de tênis parece só uma agenda, mas tem muita regra por trás: turmas de dupla, grupo, individual e escolinha;
+        alunos que só podem dividir horário com quem é de nível parecido; faltas avisadas que viram crédito de reposição;
+        chuva que cancela aula; quadras alugadas por hora; professores com horários fixos. O Tennix junta tudo isso num lugar só,
+        com um perfil para cada pessoa da escola: administração, secretaria, professor e aluno.
+      </p>
+      <p class="reveal">Hoje o sistema está em uso real pela secretaria de uma escola com cerca de 300 alunos em duas unidades.</p>
+    </section>
+
+    <!-- ============ DESTAQUES ============ -->
+    <section class="case-section container" aria-labelledby="feat-title">
+      <span class="kicker reveal">O produto</span>
+      <h2 id="feat-title" class="reveal">Principais telas</h2>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Grade semanal: o centro da operação</h3>
+          <p>Mostra cada quadra na semana, com o tipo de aula, o professor e os alunos de cada horário. A grade junta os horários fixos com o que acontece de verdade: reposições, avulsas, aulas teste e presenças.</p>
+          <ul class="highlights">
+            <li>Alerta quando um grupo junta níveis incompatíveis (máximo de 1 classe de diferença)</li>
+            <li>Horários livres com vagas, prontos para encaixar uma reposição</li>
+            <li>Feriados aparecem na grade e não geram aula</li>
+            <li>Filtro por quadra e por professor, navegação entre semanas</li>
+          </ul>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/tennix/grade.webp" aria-label="Ampliar: grade semanal">
+            <img src="../assets/projetos/tennix/grade-sm.webp" srcset="../assets/projetos/tennix/grade-sm.webp 720w, ../assets/projetos/tennix/grade.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Grade semanal do Tennix com legenda de tipos de aula, marcações de turma e os horários da semana" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Cada aula, ajustável sem bagunçar a grade</h3>
+          <p>Ao clicar numa aula, a secretaria adiciona ou remove alunos e troca professor, horário ou quadra. Cada mudança pode valer <strong>só neste dia</strong> ou ser <strong>fixada na grade</strong> para todas as semanas.</p>
+          <ul class="highlights">
+            <li>Desmarcar por chuva gera crédito de reposição de 60 dias</li>
+            <li>Observações por aula e por turma</li>
+            <li>Tipo da turma e nível validados na hora</li>
+          </ul>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/tennix/grade-aula.webp" aria-label="Ampliar: gerenciar aula">
+            <img src="../assets/projetos/tennix/grade-aula-sm.webp" srcset="../assets/projetos/tennix/grade-aula-sm.webp 720w, ../assets/projetos/tennix/grade-aula.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Janela 'Gerenciar aula' com alunos da turma, professor, horário, quadra e as opções 'Só neste dia' e 'Fixar na grade'" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Painel do administrador</h3>
+          <p>Abre com os números do dia: alunos, professores, aulas e locações. Mostra também o volume da semana, a ocupação diária e os últimos cancelamentos e remarcações.</p>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/tennix/dashboard.webp" aria-label="Ampliar: painel do administrador">
+            <img src="../assets/projetos/tennix/dashboard-sm.webp" srcset="../assets/projetos/tennix/dashboard-sm.webp 720w, ../assets/projetos/tennix/dashboard.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Painel inicial com indicadores de alunos, professores, aulas e locações, gráfico de volume da semana e ocupação" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Usuários, turmas e reposições</h3>
+          <p>Mostra todo mundo da escola numa tabela só, com perfil, classe, turmas fixas e créditos de reposição em aberto. Novos usuários entram por convite: recebem um e-mail e definem a própria senha.</p>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/tennix/usuarios.webp" aria-label="Ampliar: usuários">
+            <img src="../assets/projetos/tennix/usuarios-sm.webp" srcset="../assets/projetos/tennix/usuarios-sm.webp 720w, ../assets/projetos/tennix/usuarios.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Lista de usuários com filtros por perfil, classe de nível, turmas fixas, reposições e status" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Histórico de tudo o que mudou</h3>
+          <p>Registra quem mudou aluno de turma, marcou reposição, desmarcou, gerou crédito ou trocou professor, e quando. Quando surge uma dúvida, a resposta está num filtro, e não na memória de alguém.</p>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/tennix/alteracoes.webp" aria-label="Ampliar: histórico de alterações">
+            <img src="../assets/projetos/tennix/alteracoes-sm.webp" srcset="../assets/projetos/tennix/alteracoes-sm.webp 720w, ../assets/projetos/tennix/alteracoes.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Histórico de alterações com filtros por tipo e a lista de ações com autor e horário" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Aulas experimentais: do interessado à matrícula</h3>
+          <p>Quem procura a escola vira um interessado, com origem, unidade e contato. A aula experimental pode ser marcada dentro de uma aula de turma ou num horário livre, e cada caso é acompanhado até o desfecho.</p>
+          <ul class="highlights">
+            <li>Funil com interessados, quem fez a aula, comparecimento e conversão</li>
+            <li>Se a aula da turma é cancelada, o interessado vai sozinho para "a remarcar"</li>
+            <li>Registrar presença, remarcar e registrar o desfecho direto da lista</li>
+          </ul>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/tennix/interessados.webp" aria-label="Ampliar: interessados e aulas experimentais">
+            <img src="../assets/projetos/tennix/interessados-sm.webp" srcset="../assets/projetos/tennix/interessados-sm.webp 720w, ../assets/projetos/tennix/interessados.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Tela de interessados com indicadores de conversão, filtros e a lista de aulas experimentais marcadas" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Financeiro do mês, por quadra e por origem</h3>
+          <p>Mostra o que era para entrar, o que já entrou e o que falta, separado por unidade e por origem: mensalidades, locações e aulas avulsas. Abaixo vem cobrança por cobrança, com <em>Marcar como recebido</em> e <em>Desfazer</em>.</p>
+          <ul class="highlights">
+            <li>Exportação do mês em planilha</li>
+            <li>Valores de receita visíveis só para o administrador</li>
+          </ul>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/tennix/financeiro.webp" aria-label="Ampliar: relatório financeiro">
+            <img src="../assets/projetos/tennix/financeiro-sm.webp" srcset="../assets/projetos/tennix/financeiro-sm.webp 720w, ../assets/projetos/tennix/financeiro.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Relatório financeiro de outubro com os totais era para entrar, já entrou e falta entrar, e o detalhamento por quadra" />
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ APP DO ALUNO ============ -->
+    <section class="case-section container" aria-labelledby="app-title">
+      <span class="kicker reveal">Mobile</span>
+      <h2 id="app-title" class="reveal">O app do aluno</h2>
+      <p class="reveal">É instalável como PWA e foi pensado para o celular: o aluno vê a próxima aula, desmarca dentro das regras da escola, usa o crédito para remarcar e reserva quadra, sem precisar mandar mensagem para a secretaria.</p>
+
+      <div class="phones" style="--cols: 3">
+        <figure class="reveal">
+          <div class="phone">
+            <button class="zoom" type="button" data-full="../assets/projetos/tennix/aluno-inicio.webp" aria-label="Ampliar: início do aluno">
+              <img src="../assets/projetos/tennix/aluno-inicio-sm.webp" srcset="../assets/projetos/tennix/aluno-inicio-sm.webp 390w, ../assets/projetos/tennix/aluno-inicio.webp 780w" sizes="(min-width: 800px) 320px, 68vw" width="780" height="1688" loading="lazy" decoding="async" alt="Início do aluno com a próxima aula, professor e botões de desmarcar e remarcar" />
+            </button>
+          </div>
+          <figcaption><strong>Próxima aula</strong>Desmarcar ou remarcar com um toque</figcaption>
+        </figure>
+        <figure class="reveal">
+          <div class="phone">
+            <button class="zoom" type="button" data-full="../assets/projetos/tennix/aluno-agenda.webp" aria-label="Ampliar: agenda do aluno">
+              <img src="../assets/projetos/tennix/aluno-agenda-sm.webp" srcset="../assets/projetos/tennix/aluno-agenda-sm.webp 390w, ../assets/projetos/tennix/aluno-agenda.webp 780w" sizes="(min-width: 800px) 320px, 68vw" width="780" height="1688" loading="lazy" decoding="async" alt="Agenda semanal do aluno com créditos de reposição e botões para reservar quadra e marcar aula" />
+            </button>
+          </div>
+          <figcaption><strong>Agenda e créditos</strong>Reposição e reserva de quadra</figcaption>
+        </figure>
+        <figure class="reveal">
+          <div class="phone">
+            <button class="zoom" type="button" data-full="../assets/projetos/tennix/aluno-historico.webp" aria-label="Ampliar: histórico do aluno">
+              <img src="../assets/projetos/tennix/aluno-historico-sm.webp" srcset="../assets/projetos/tennix/aluno-historico-sm.webp 390w, ../assets/projetos/tennix/aluno-historico.webp 780w" sizes="(min-width: 800px) 320px, 68vw" width="780" height="1688" loading="lazy" decoding="async" alt="Histórico de aulas do aluno com data, hora, professor e status" />
+            </button>
+          </div>
+          <figcaption><strong>Histórico</strong>Todas as aulas, com status</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ARQUITETURA ============ -->
+    <section class="case-section container" aria-labelledby="arq-title">
+      <span class="kicker reveal">Engenharia</span>
+      <h2 id="arq-title" class="reveal">Arquitetura e decisões técnicas</h2>
+      <div class="decisions">
+        <article class="decision reveal">
+          <h3>Segurança no banco, não só na tela</h3>
+          <p>O controle de acesso por perfil é feito com Row Level Security no PostgreSQL. Mesmo uma chamada direta à API só enxerga o que aquele perfil pode ver.</p>
+        </article>
+        <article class="decision reveal">
+          <h3>Regras de agenda dentro do banco</h3>
+          <p>As aulas são geradas pelo próprio banco a partir da grade fixa. Assim, a regra fica num lugar só e vale igual para todas as telas.</p>
+        </article>
+        <article class="decision reveal">
+          <h3>Estado do servidor com TanStack Query</h3>
+          <p>Cache, carregamento e mutations padronizados. Toda tela trata loading, erro e estado vazio do mesmo jeito.</p>
+        </article>
+        <article class="decision reveal">
+          <h3>Validação de ponta a ponta</h3>
+          <p>Formulários com React Hook Form e esquemas Zod. O mesmo contrato valida o que o usuário digita e o que vai para o banco.</p>
+        </article>
+        <article class="decision reveal">
+          <h3>Convites por Edge Function</h3>
+          <p>O cadastro de usuários envia um convite por e-mail a partir de uma função no Supabase. A senha nunca passa pela administração.</p>
+        </article>
+        <article class="decision reveal">
+          <h3>White-label por configuração</h3>
+          <p>Nome, logo e cores da escola vêm de variáveis de ambiente, sem mexer em componente. As cores de texto são calculadas por luminância para manter o contraste AA.</p>
+        </article>
+      </div>
+
+      <ul class="tags" aria-label="Tecnologias" style="margin-top: 28px">
+        <li class="tag">React 18</li><li class="tag">TypeScript</li><li class="tag">Vite</li><li class="tag">Tailwind CSS</li>
+        <li class="tag">shadcn/ui</li><li class="tag">TanStack Query</li><li class="tag">React Hook Form</li><li class="tag">Zod</li>
+        <li class="tag">Supabase</li><li class="tag">PostgreSQL</li><li class="tag">Edge Functions</li><li class="tag">Recharts</li><li class="tag">Vitest</li>
+      </ul>
+    </section>
+
+    <!-- ============ MEU PAPEL ============ -->
+    <section class="case-section container" aria-labelledby="papel-title">
+      <span class="kicker reveal">Meu papel</span>
+      <h2 id="papel-title" class="reveal">O que eu fiz</h2>
+      <p class="reveal">
+        Fiz o Tennix sozinho, de ponta a ponta. Levantei as regras com a escola, desenhei o produto e as telas, modelei o banco
+        e as políticas de segurança, e desenvolvi o frontend e o backend. Também migrei os dados do sistema anterior,
+        preparei manuais e vídeos tutoriais para a secretaria e sigo evoluindo a plataforma junto com a escola.
+      </p>
+
+      <p class="case-note reveal">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+        As capturas foram feitas num ambiente local com dados fictícios. O repositório é privado. Se quiser ver o sistema funcionando, fale comigo.
+      </p>
+    </section>
+
+    <!-- ============ PRÓXIMO ============ -->
+    <section class="container" style="padding-bottom: 80px" aria-label="Próximo projeto">
+      <a class="next-project" href="vivanti.html">
+        <span><small>Próximo projeto</small><strong>Vivanti</strong></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Captura ampliada">
+    <button class="icon-btn modal-close" type="button" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Paulo Henrique Sendas · Belo Horizonte, MG</p>
+      <a href="../index.html" class="back-top">Voltar ao início ↑</a>
+    </div>
+  </footer>
+
+  <script src="../js/script.js?v=20261222" defer></script>
+</body>
+</html>
