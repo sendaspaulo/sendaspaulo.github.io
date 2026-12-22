@@ -56,7 +56,7 @@ Habilidades funcionam igual, no array `skills`. Para um ícone novo, adicione um
 ### Páginas de projeto (estudos de caso)
 
 Projetos com `page` no array viram um link para uma página própria em `projetos/`
-(hoje: `projetos/tennix.html`, `projetos/vivanti.html` e `projetos/nazza.html`). Para criar outra, copie uma delas,
+(hoje: `projetos/tennix.html`, `projetos/vivanti.html`, `projetos/nazza.html` e `projetos/frota.html`). Para criar outra, copie uma delas,
 troque os textos e as imagens e aponte `page` para o novo arquivo.
 
 - Capturas ficam em `assets/projetos/<projeto>/`, em WebP, em dois tamanhos: `nome.webp`

@@ -90,6 +90,27 @@ const projects = [
     cover: "assets/projetos/nazza/painel-sm.webp",
     coverAlt: "Painel inicial do Nazza com totais de imóveis, contratos e aluguéis",
   },
+  {
+    featured: true,
+    title: "Painel de frota",
+    tagline: "Protótipo de monitoramento veicular para a Eu Te Acho",
+    description:
+      "Painel navegável que transforma os dados do rastreador em mapa ao vivo, telemetria, trajetos, nota de direção e alertas para o gestor de frota.",
+    highlights: [
+      "Mapa ao vivo com a ficha e o trajeto do dia de cada veículo",
+      "Telemetria: velocidade, ignição, tensão e quedas bruscas",
+      "Resumo da rota escrito a partir das posições, pronto para enviar",
+      "Um arquivo HTML só, com mapa e gráficos sem serviço externo",
+    ],
+    tags: ["JavaScript", "Leaflet", "SVG", "Python", "API REST"],
+    repo: "",
+    private: true,
+    demo: "",
+    icon: "truck",
+    page: "projetos/frota.html",
+    cover: "assets/projetos/frota/mapa-sm.webp",
+    coverAlt: "Mapa ao vivo do painel de frota com o trajeto e a ficha de um veículo",
+  },
 ];
 
 /* ---------- 1b. PESQUISA E TRABALHOS ACADÊMICOS ----------
@@ -233,6 +254,7 @@ const icons = {
   tennis: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M5 4.9a10 10 0 0 1 0 14.2M19 4.9a10 10 0 0 0 0 14.2"/></svg>`,
   drop: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7S5 10 5 14.5a7 7 0 0 0 14 0C19 10 12 2.7 12 2.7z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg>`,
   building: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg>`,
+  truck: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg>`,
   lock: `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>`,
   route: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6.5"/></svg>`,
   ball: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 7 4.3 3.1-1.6 5h-5.4l-1.6-5z"/><path d="M12 7V2.5M16.3 10.1l4.3-1.4M14.7 15.1l2.7 3.7M9.3 15.1l-2.7 3.7M7.7 10.1 3.4 8.7"/></svg>`,

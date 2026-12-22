@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ============ SEO ============ -->
+  <title>Painel de frota | Paulo Henrique Sendas</title>
+  <meta name="description" content="Estudo de caso: protótipo navegável de monitoramento de frota feito para a Eu Te Acho, com mapa, telemetria, trajetos, nota de direção e alertas a partir dos dados do rastreador." />
+  <meta name="author" content="Paulo Henrique Sendas" />
+  <meta name="theme-color" content="#0b0d12" />
+  <!-- EDITAR: URL final do site -->
+  <link rel="canonical" href="https://sendaspaulo.github.io/projetos/frota.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Painel de frota | Paulo Henrique Sendas" />
+  <meta property="og:description" content="Protótipo navegável de monitoramento de frota a partir dos dados do rastreador." />
+  <meta property="og:url" content="https://sendaspaulo.github.io/projetos/frota.html" />
+  <meta property="og:image" content="https://sendaspaulo.github.io/assets/projetos/frota/visao.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236d8bff'/%3E%3Ctext x='16' y='19.5' font-family='Arial' font-weight='700' font-size='8.5' text-anchor='middle' fill='%230b0d12'%3EPHSR%3C/text%3E%3C/svg%3E" />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="../assets/projetos/frota/visao.webp" imagesrcset="../assets/projetos/frota/visao-sm.webp 720w, ../assets/projetos/frota/visao.webp 1440w" imagesizes="(min-width: 1080px) 1040px, 100vw" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="../index.html" class="logo" aria-label="Paulo Henrique Sendas — início">PHSR<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html#sobre">Sobre</a></li>
+        <li><a href="../index.html#habilidades">Habilidades</a></li>
+        <li><a href="../index.html#projetos" class="active" aria-current="true">Projetos</a></li>
+        <li><a href="../index.html#trajetoria">Trajetória</a></li>
+        <li><a href="../index.html#contato">Contato</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Alternar para tema claro">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ CAPA ============ -->
+    <section class="case-hero container" aria-labelledby="case-title">
+      <a class="back-link" href="../index.html#projetos">← Todos os projetos</a>
+      <span class="badge">Projeto em destaque</span>
+      <h1 id="case-title">Painel de frota</h1>
+      <p class="case-tagline">Protótipo de monitoramento veicular para a Eu Te Acho</p>
+      <p class="case-lead">
+        Um painel navegável que transforma os dados brutos do rastreador em respostas para o gestor de frota:
+        onde está cada veículo, por onde passou, como foi dirigido e o que precisa de atenção hoje.
+      </p>
+
+      <dl class="case-meta">
+        <div><dt>Tipo</dt><dd>Protótipo navegável · web</dd></div>
+        <!-- EDITAR: confirme o papel e o período -->
+        <div><dt>Papel</dt><dd>Design e desenvolvimento</dd></div>
+        <div><dt>Período</dt><dd>Dez 2026</dd></div>
+        <div><dt>Stack</dt><dd>JavaScript · Leaflet · SVG</dd></div>
+      </dl>
+
+      <figure class="frame case-cover">
+        <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <button class="zoom" type="button" data-full="../assets/projetos/frota/visao.webp" aria-label="Ampliar: visão geral">
+          <img src="../assets/projetos/frota/visao.webp" srcset="../assets/projetos/frota/visao-sm.webp 720w, ../assets/projetos/frota/visao.webp 1440w" sizes="(min-width: 1080px) 1040px, 100vw" width="1440" height="900" fetchpriority="high" alt="Visão geral do painel de frota com veículos com sinal, quilômetros rodados, mapa do Brasil com a frota e alertas que precisam de atenção" />
+        </button>
+      </figure>
+    </section>
+
+    <!-- ============ CONTEXTO ============ -->
+    <section class="case-section container" aria-labelledby="ctx-title">
+      <span class="kicker reveal">Contexto</span>
+      <h2 id="ctx-title" class="reveal">Do dado do rastreador à decisão do gestor</h2>
+      <p class="reveal">
+        A Eu Te Acho trabalha com monitoramento veicular. O rastreador entrega posições, velocidade, ignição, tensão e alertas,
+        mas quem gerencia uma frota quer outra coisa: saber quem está rodando, quem ficou parado com o motor ligado,
+        quem passou do limite e qual rastreador parou de responder. O protótipo foi feito para mostrar esse painel
+        funcionando com a frota de um cliente, espalhada por vários estados, com caminhões, picapes e máquinas.
+      </p>
+    </section>
+
+    <!-- ============ DESTAQUES ============ -->
+    <section class="case-section container" aria-labelledby="feat-title">
+      <span class="kicker reveal">O produto</span>
+      <h2 id="feat-title" class="reveal">Principais telas</h2>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Mapa ao vivo, com a ficha de cada veículo</h3>
+          <p>A lista à esquerda filtra por situação e busca por placa, veículo ou cidade. Ao escolher um veículo, o mapa mostra o trajeto do dia e a ficha traz velocidade, ignição, tensão, bateria do rastreador, odômetro e o resumo de hoje.</p>
+          <ul class="highlights">
+            <li>Quatro situações: em rota, motor ligado parado, parado e sem sinal há mais de 3 horas</li>
+            <li>O lugar aparece como distância até a cidade mais próxima, sem depender de serviço externo</li>
+          </ul>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/frota/mapa.webp" aria-label="Ampliar: mapa ao vivo">
+            <img src="../assets/projetos/frota/mapa-sm.webp" srcset="../assets/projetos/frota/mapa-sm.webp 720w, ../assets/projetos/frota/mapa.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Mapa ao vivo com a lista de veículos, o trajeto do dia de um caminhão e a ficha com velocidade, tensão e odômetro" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Telemetria do dia</h3>
+          <p>Cada posição recebida traz velocidade, ignição e tensão. A tela junta tudo por veículo: gráfico de velocidade com o limite de referência, tempo andando e parado com o motor ligado, e as quedas bruscas de velocidade.</p>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/frota/telemetria.webp" aria-label="Ampliar: telemetria">
+            <img src="../assets/projetos/frota/telemetria-sm.webp" srcset="../assets/projetos/frota/telemetria-sm.webp 720w, ../assets/projetos/frota/telemetria.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Telemetria de um caminhão com velocidade máxima, distância, motor ligado e o gráfico de velocidade ao longo do dia" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Trajetos com paradas</h3>
+          <p>O percurso do dia vira uma linha do tempo: de onde saiu, onde parou por 10 minutos ou mais, por quanto tempo e quantos quilômetros rodou entre uma parada e outra. Os trechos acima do limite ficam destacados no mapa.</p>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/frota/rotas.webp" aria-label="Ampliar: trajetos">
+            <img src="../assets/projetos/frota/rotas-sm.webp" srcset="../assets/projetos/frota/rotas-sm.webp 720w, ../assets/projetos/frota/rotas.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Trajetos do dia com a lista de veículos, o percurso no mapa e a linha do tempo das paradas" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Nota de direção por veículo</h3>
+          <p>Um ranking compara os veículos com números proporcionais, por quilômetro ou por tempo, para não punir quem rodou mais: velocidade máxima, tempo acima do limite, alertas a cada 100 km e tempo de motor ligado parado.</p>
+          <ul class="highlights">
+            <li>A nota pesa excesso de velocidade, motor ligado parado e alertas, e os pesos podem ser ajustados à política da empresa</li>
+          </ul>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/frota/ranking.webp" aria-label="Ampliar: ranking de direção">
+            <img src="../assets/projetos/frota/ranking-sm.webp" srcset="../assets/projetos/frota/ranking-sm.webp 720w, ../assets/projetos/frota/ranking.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Comparativo de direção entre veículos com nota, quilômetros do dia, velocidade máxima e tempo de motor ligado parado" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Resumo da rota, pronto para enviar</h3>
+          <p>É a parte de que mais gosto. Com um clique, o painel lê as posições do dia e escreve o resumo da rota de um veículo em linguagem direta, com uma frase de conclusão no topo. O texto pode ser copiado e enviado como está.</p>
+          <ul class="highlights">
+            <li>Jornada: horário, distância e de onde até onde rodou</li>
+            <li>Trechos críticos: o pior trecho, com média, tempo acima do limite e o pico de velocidade</li>
+            <li>Motor ligado parado e qualidade do sinal do rastreador</li>
+            <li>Pontos de atenção, que deixam claro o que é referência do protótipo</li>
+          </ul>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/frota/resumo-rota.webp" aria-label="Ampliar: resumo da rota">
+            <img src="../assets/projetos/frota/resumo-rota-sm.webp" srcset="../assets/projetos/frota/resumo-rota-sm.webp 410w, ../assets/projetos/frota/resumo-rota.webp 819w" sizes="(min-width: 960px) 600px, 100vw" width="819" height="1300" loading="lazy" decoding="async" alt="Resumo da rota de um caminhão com conclusão, indicadores do dia, gráfico de velocidade, trechos críticos, motor ligado parado, sinal do rastreador e pontos de atenção" />
+          </button>
+        </figure>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text reveal">
+          <h3>Alertas em ordem de urgência</h3>
+          <p>Os eventos do rastreador, mais os que o painel deriva das posições, são separados por tipo (velocidade, bateria e sinal) e marcados por gravidade, cada um com hora, lugar e um atalho para ver o veículo no mapa.</p>
+        </div>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="zoom" type="button" data-full="../assets/projetos/frota/alertas.webp" aria-label="Ampliar: alertas">
+            <img src="../assets/projetos/frota/alertas-sm.webp" srcset="../assets/projetos/frota/alertas-sm.webp 720w, ../assets/projetos/frota/alertas.webp 1440w" sizes="(min-width: 960px) 600px, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Lista de alertas com hora, tipo, descrição, local e veículo, filtrada por velocidade, bateria e sinal" />
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ARQUITETURA ============ -->
+    <section class="case-section container" aria-labelledby="arq-title">
+      <span class="kicker reveal">Engenharia</span>
+      <h2 id="arq-title" class="reveal">Arquitetura e decisões técnicas</h2>
+      <div class="decisions">
+        <article class="decision reveal">
+          <h3>Um arquivo só</h3>
+          <p>O protótipo inteiro é uma página HTML com CSS e JavaScript puros. Abre direto no navegador, sem build nem servidor, e pode ser enviado por e-mail ou mensagem.</p>
+        </article>
+        <article class="decision reveal">
+          <h3>Dados do rastreador embutidos</h3>
+          <p>Posições, alertas e odômetros vêm da API do rastreador e ficam gravados como JSON dentro da página. O que a tela mostra é uma foto fiel daquele momento.</p>
+        </article>
+        <article class="decision reveal">
+          <h3>Mapa sem serviço externo</h3>
+          <p>Leaflet desenha o mapa sobre contornos da Natural Earth embutidos na página, sem tiles nem chave de API. A cidade mais próxima é calculada no navegador.</p>
+        </article>
+        <article class="decision reveal">
+          <h3>Indicadores derivados das posições</h3>
+          <p>Distância, paradas, tempo de motor ligado parado, quedas bruscas e nota de direção são calculados no cliente a partir da sequência de posições.</p>
+        </article>
+        <article class="decision reveal">
+          <h3>Gráficos em SVG</h3>
+          <p>Os gráficos de velocidade e as miniaturas do ranking são SVG gerados à mão, sem biblioteca de gráficos.</p>
+        </article>
+        <article class="decision reveal">
+          <h3>Só o que a API informa</h3>
+          <p>Cargas e manutenção ficaram de fora, porque o rastreador não informa. O protótipo avisa isso na tela em vez de inventar dado.</p>
+        </article>
+      </div>
+
+      <ul class="tags" aria-label="Tecnologias" style="margin-top: 28px">
+        <li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li><li class="tag">Leaflet</li><li class="tag">SVG</li><li class="tag">Python</li><li class="tag">API REST</li>
+      </ul>
+    </section>
+
+    <!-- ============ MEU PAPEL ============ -->
+    <section class="case-section container" aria-labelledby="papel-title">
+      <span class="kicker reveal">Meu papel</span>
+      <h2 id="papel-title" class="reveal">O que eu fiz</h2>
+      <!-- EDITAR: ajuste este texto ao que você fez -->
+      <p class="reveal">
+        Fiz o protótipo sozinho: a coleta dos dados na API do rastreador, a definição dos indicadores,
+        o desenho das telas e o desenvolvimento.
+      </p>
+
+      <p class="case-note reveal">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+        Nas capturas, as placas e os nomes dos equipamentos são fictícios e a marca do cliente foi removida. O protótipo original não é público.
+      </p>
+    </section>
+
+    <!-- ============ PRÓXIMO ============ -->
+    <section class="container" style="padding-bottom: 80px" aria-label="Próximo projeto">
+      <a class="next-project" href="tennix.html">
+        <span><small>Próximo projeto</small><strong>Tennix</strong></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Captura ampliada">
+    <button class="icon-btn modal-close" type="button" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Paulo Henrique Sendas · Belo Horizonte, MG</p>
+      <a href="../index.html" class="back-top">Voltar ao início ↑</a>
+    </div>
+  </footer>
+
+  <script src="../js/script.js?v=20261222c" defer></script>
+</body>
+</html>
